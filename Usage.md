@@ -26,20 +26,24 @@ Extract related (or similar) examples.
         [-iterate  ITERATE]       use ITERATE as the number of hash keys (default 1)
         [-maxRecommend  SIZE]     use SIZE as the maximum number of recommendation for one example
         [-help]                   show this message
+
 Feature Extraction from related examples
+==============================================
 Extract features from related examples.
 
-bin/likelike featureExtraction  
-    -input INPUT              use INPUT as input resource (output file of lsh)
-    -output OUTPUT            use OUTPUT as outupt prefix
-    -feature FEATURE          use feature as input resource (input file of lsh)
-    [-help]                   show this message 
-Validation of the result fo Related instance extraction
+    $bin/likelike featureExtraction  
+         -input INPUT              use INPUT as input resource (output file of lsh)
+         -output OUTPUT            use OUTPUT as outupt prefix
+         -feature FEATURE          use feature as input resource (input file of lsh)
+        [-help]                   show this message 
+
+Validation of the result of Related instance extraction
+===========================================================
 Validate the output from LSH.
 
-bin/likelike validate
-    -input INPUT              use INPUT as input resource (output file of lsh)
-    -output OUTPUT            use OUTPUT as outupt prefix
-    -feature FEATURE          use FEATURE as an input dir (input file of lsh)
-    -threshold VALUE          use VALUE as the threshold  to output pairs
-    [-help]                   show this message
+    $bin/likelike validate
+        -input INPUT              use INPUT as input resource (output file of lsh)
+        -output OUTPUT            use OUTPUT as outupt prefix
+        -feature FEATURE          use FEATURE as an input dir (input file of lsh)
+        -threshold VALUE          use VALUE as the threshold  to output pairs
+        [-help]                   show this message

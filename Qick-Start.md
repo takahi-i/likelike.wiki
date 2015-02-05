@@ -1,5 +1,5 @@
 # Requirements
-- Java 1.6.0 or greater
+- Java 1.7.0 or greater
 - Hadoop 2.4 or greater
 
 
